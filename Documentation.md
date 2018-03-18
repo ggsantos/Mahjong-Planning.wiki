@@ -1,1 +1,0 @@
-Article: https://pt.sharelatex.com/read/hyjkvqvkjvwm
