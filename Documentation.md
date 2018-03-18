@@ -1,1 +1,1 @@
-[Article:](https://pt.sharelatex.com/read/hyjkvqvkjvwm)
+Article: https://pt.sharelatex.com/read/hyjkvqvkjvwm
