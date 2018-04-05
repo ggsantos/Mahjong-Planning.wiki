@@ -8,4 +8,4 @@ Com a utilização da TLA é possível transformar afirmações como "Para qualq
 
 Como é possível especificar a ação de um estado em um momento do tempo, a TLA proporciona uma maneira relativamente simples para formalizar o fluxo do jogo. Por este motivo, é desejado utilizar a TLA para a formalização do programa que irá simular o fluxo de jogo e permitir a interação das IAs e do jogador.
 
-Será utilizada a [TLA ToolBox](https://lamport.azurewebsites.net/tla/toolbox.html) para a escrita e verificação da formalização em TLA.
+Será utilizada a [TLA Toolbox](https://lamport.azurewebsites.net/tla/toolbox.html) para a escrita e verificação da formalização em TLA.
