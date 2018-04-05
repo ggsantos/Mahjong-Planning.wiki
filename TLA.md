@@ -5,3 +5,5 @@ A TLA introduz o conceito de tempo para fórmulas lógicas. Para que isto seja p
 * □ : Sempre
 * ◇ : Em algum momento
 * ○  : Em seguida
+
+Com a utilização da TLA é possível transformar afirmações como "Para qualquer estado, se um \textit{request} de um recurso acontece, então ele irá, em algum momento, ser atendido" na fórmula: □(*request* -> ◇*acknowledged*), onde *request* representa o ato de requerer um recurso e *akwonledged* representa o ato de atender.
