@@ -1,0 +1,1 @@
+Diagrama de Entidades : [https://drive.google.com/file/d/1jrbEdF9CuHL_e6dWbntNnCCs0hT4sB_B/view?usp=sharing](https://drive.google.com/file/d/1jrbEdF9CuHL_e6dWbntNnCCs0hT4sB_B/view?usp=sharing)
